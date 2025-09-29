@@ -1,0 +1,158 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header nav {
+    background-color: #1e40af;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+header nav h1 {
+    font-size: 22px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+header nav ul li a:hover,
+header nav ul li a.btn-sair {
+    background-color: #374ac7;
+    border-radius: 5px;
+}
+
+/* Seção do formulário */
+.agendamento-section {
+    max-width: 800px;
+    margin: 50px auto 100px; /* deixa espaço para o footer fixo */
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.agendamento-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e40af;
+}
+
+/* Formulário */
+.agendamento-form .form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.agendamento-form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Botões */
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.btn-submit,
+.btn-reset {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-submit {
+    background-color: #1e40af;
+    color: white;
+}
+
+.btn-submit:hover {
+    background-color: #1b36a0;
+}
+
+.btn-reset {
+    background-color: #cbd5e1;
+    color: #1e293b;
+}
+
+.btn-reset:hover {
+    background-color: #a0aec0;
+}
+
+/* Footer fixo */
+footer {
+    background-color: #1e40af;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+footer a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
