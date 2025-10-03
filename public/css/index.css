@@ -127,3 +127,35 @@ section {
 .footer a:hover {
     text-decoration: underline;
 }
+
+.services-list li {
+    margin-bottom: 1.5rem;
+}
+
+.price {
+    display: block;
+    margin-top: 0.2rem;
+    font-weight: bold;
+    color: #29009b; /* verde */
+}
+
+.toggle-link {
+    display: inline-block;
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
+    color: #007BFF;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.toggle-link:hover {
+    color: #0056b3;
+}
+
+.service-info {
+    display: none;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+

@@ -25,6 +25,7 @@ class StoreUserRequest extends FormRequest
             'name' => 'required|string|max:255',
             'email' => 'required|email|unique:users',
             'cpf' => 'required|unique:users',
+            'telefone' => 'required|unique:users',
             'password' => 'required|min:8|confirmed'
         ];
     }

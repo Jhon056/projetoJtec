@@ -31,6 +31,9 @@
         <label>CPF: </label>
         <input type="text" name="cpf" placeholder="Somente números" value="{{ old('cpf') }}">
 
+        <label>Telefone: </label>
+        <input type="text" name="telefone" placeholder="Telefone com DDD" value="{{ old('telefone') }}">
+
         <label>Senha: </label>
         <input type="password" name="password" placeholder="Mínimo 8 caracteres">
 

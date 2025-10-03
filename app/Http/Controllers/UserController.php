@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Http\Requests\StoreUserRequest;
 use App\Http\Requests\LoginUserRequest;
+use App\Models\Agendamento;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
@@ -16,7 +17,8 @@ class UserController extends Controller
 {
     public function index()
     {
-        return view('index');
+        $agendamentos = Agendamento::all();
+        return view('index', compact('agendamentos'));
     }
 
     public function login()
@@ -31,7 +33,7 @@ class UserController extends Controller
             'password' => $request->input('password'), // aqui a mesma coisa do CPF
         ]; 
 
-        if (Auth::attempt($credentials)) { //tenta autenticar o usuário com as credenciais fornecidas
+        if (Auth::attempt($credentials)) { //tenta autenticar o usuário comparando as credenciais fornecidas
             $request->session()->regenerate(); // isso é uma camada de segurança, ele regenera o ID da sessão após o login
             return redirect()->route('agendamento.create')->with('success', 'Login realizado com sucesso!');
         }
@@ -75,8 +77,8 @@ class UserController extends Controller
 
     public function store(StoreUserRequest $request)
     {
-        User::create($request->all());
-        return redirect()->route('user.dashboard')->with('success', 'Usuário cadastrado!');
+        User::create($request->all()); //cria um novo registro no banco de dados
+        return redirect()->route('user.login')->with('success', 'Usuário cadastrado!');
     }
 
     public function esqueciSenha()
