@@ -32,24 +32,24 @@ body {
     font-size: 22px;
 }
 
-.nav-links {
+.links {
     list-style: none;
     display: flex;
     gap: 20px;
 }
 
-.nav-links li a {
+.links li a {
     text-decoration: none;
     color: white;
     font-weight: bold;
 }
 
-.nav-links li a:hover {
+.links li a:hover {
     text-decoration: underline;
 }
 
 /* Conteúdo principal */
-.main-content {
+.principal {
     max-width: 1200px;
     margin: 30px auto;
     padding: 0 20px;
@@ -68,46 +68,51 @@ section {
     margin-right: auto;
 }
 
-.section-title {
+.titulo_agendamento {
     margin-bottom: 15px;
     color: #1e293b;
 }
 
-.hero-title {
+.titulo1 {
     text-align: center;
     margin-bottom: 10px;
 }
 
-.hero-text {
-    text-align: justify;
+.text {
+    text-align: center;
     margin-bottom: 10px;
 }
 
 /* Listas */
-.services-list, .why-list {
+.motivoIda {
+    list-style: disc inside;
+    margin-left: 20px;
+}
+
+.porqueIr{
     list-style: disc inside;
     margin-left: 20px;
 }
 
 /* Tabela */
-.users-table {
+.tabela_agendamento {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
 }
 
-.users-table th, .users-table td {
+.tabela_agendamento th, .tabela_agendamento td {
     padding: 10px;
     border: 1px solid #ddd;
     text-align: left;
 }
 
-.users-table th {
+.tabela_agendamento th {
     background-color: #1e40af;
     color: white;
 }
 
-.users-table tr:nth-child(even) {
+.tabela_agendamento tr:nth-child(even) {
     background-color: #f9f9f9;
 }
 
@@ -128,18 +133,18 @@ section {
     text-decoration: underline;
 }
 
-.services-list li {
+.motivoIda li {
     margin-bottom: 1.5rem;
 }
 
-.price {
+.valor {
     display: block;
     margin-top: 0.2rem;
     font-weight: bold;
-    color: #29009b; /* verde */
+    color: #dd0101;
 }
 
-.toggle-link {
+.saibaMais {
     display: inline-block;
     margin-top: 0.3rem;
     font-size: 0.9rem;
@@ -148,14 +153,13 @@ section {
     cursor: pointer;
 }
 
-.toggle-link:hover {
+.saibaMais:hover {
     color: #0056b3;
 }
 
-.service-info {
+.informacoes {
     display: none;
     margin-top: 0.5rem;
     font-size: 0.9rem;
     color: #555;
 }
-

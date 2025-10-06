@@ -1,0 +1,114 @@
+/* ====== Estilo geral ====== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0a1930, #1a3d6b);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ====== Container principal ====== */
+.login-container {
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+}
+
+/* ====== Título ====== */
+.login-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #1a3d6b;
+    margin-bottom: 25px;
+}
+
+/* ====== Grupos de inputs ====== */
+.form-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.form-label {
+    display: block;
+    font-weight: 500;
+    color: #1a3d6b;
+    margin-bottom: 6px;
+}
+
+/* ====== Inputs ====== */
+.form-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cfd8e3;
+    border-radius: 8px;
+    outline: none;
+    font-size: 0.95rem;
+    transition: background-color 0.3s, border-color 0.3s, box-shadow 0.3s;
+    background-color: #f7f9fc;
+}
+
+.form-input:hover,
+.form-input:focus {
+    background-color: #ffffff; /* Corrige bug de transparência */
+    border-color: #1a3d6b;
+    box-shadow: 0 0 0 2px rgba(26, 61, 107, 0.2);
+}
+
+/* ====== Botão ====== */
+.btn-login {
+    margin-top: 10px;
+    width: 100%;
+    background-color: #1a3d6b;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-login:hover {
+    background-color: #0d284d;
+    transform: scale(1.03);
+}
+
+/* ====== Erros ====== */
+.error-box {
+    background-color: #ffe5e5;
+    border-left: 4px solid #d32f2f;
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-align: left;
+    font-size: 0.9rem;
+    color: #b71c1c;
+    margin-bottom: 20px;
+}
+
+.error-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* ====== Responsividade ====== */
+@media (max-width: 450px) {
+    .login-container {
+        padding: 30px 25px;
+    }
+
+    .login-title {
+        font-size: 1.2rem;
+    }
+}
+
+.esqueciSenha{
+    float: left; /* O link está flutuando na esquerda */
+}

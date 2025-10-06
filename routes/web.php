@@ -4,10 +4,17 @@ use App\Http\Controllers\AgendamentoController;
 use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
-// Route::get('/dashboard', [UserController::class, 'dashboard'])->name('user.dashboard');
+//ROTAS INDEX E CREATE
 Route::get('/', [UserController::class, 'index'])->name('user.index');
 Route::get('/create', [UserController::class, 'createUser'])->name('user.create');
+
+//ROTAS DE SENHA
 Route::get('/esqueciSenha', [UserController::class, 'esqueciSenha'])->name('user.esqueciSenha');
+Route::post('/esqueciSenha', [UserController::class, 'esqueciSenhaStore'])->name('user.esqueciSenhaStore');
+Route::get('/redefinirSenha/{id}', [UserController::class, 'redefinirSenha'])->name('user.redefinirSenha');
+Route::post('/atualizaSenha/{id}', [UserController::class, 'atualizaSenha'])->name('user.atualizaSenha');
+
+
 Route::post('/store', [UserController::class, 'store'])->name('user.store');
 Route::get('/agendamento', [AgendamentoController::class, 'createAgendamento'])->name('agendamento.create');
 Route::post('/agendamento', [AgendamentoController::class, 'agendamentoStore'])->name('agendamento.store');

@@ -6,38 +6,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Login</title>
+    <link rel="stylesheet" href="{{ asset('css/login.css') }}">
 </head>
 
 <body>
-    {{-- @if ($errors->any())
-        <div style="color: red; margin-bottom: 10px;">
-            <ul>
-                @foreach ($errors->all() as $error)
-                    <li>{{ $error }}</li>
-                @endforeach
-            </ul>
-        </div>
-    @endif --}}
 
-    <form action="{{ route('login.store') }}" method="POST">
-        @csrf
+    <div class="login-container">
+        @if ($errors->any())
+            <div class="error-box">
+                <ul>
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
 
-        <label>CPF</label>
-        <input type="text" name="cpf" value="{{ old('cpf') }}">
+        <form action="{{ route('login.store') }}" method="POST" class="login-form">
+            @csrf
 
-        @error('cpf')
-            <div>{{ $message }}</div>
-        @enderror
+            <h2 class="login-title">JTEC - Login</h2>
 
-        <label>Senha</label>
-        <input type="password" name="password">
+            <div class="form-group">
+                <label for="cpf" class="form-label">CPF</label>
+                <input type="text" id="cpf" name="cpf" class="form-input" value="{{ old('cpf') }}">
+            </div>
 
-        @error('password')
-            <div>{{ $message }}</div>
-        @enderror
+            <div class="form-group">
+                <label for="password" class="form-label">Senha</label>
+                <input type="password" id="password" name="password" class="form-input">
+            </div>
 
-        <button type="submit">Login</button>
-    </form>
+            <div class="form-group">
+                <label>Não possui cadastro? Clique <a href="{{ route('user.create') }}">aqui</a></label>
+            </div>
+            <a href="{{ route('user.esqueciSenha') }}" class="esqueciSenha">Esqueci a senha</a>
+            <button type="submit" class="btn-login">Entrar</button>
+        </form>
+    </div>
 
 </body>
 
