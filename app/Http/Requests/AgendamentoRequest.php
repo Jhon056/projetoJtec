@@ -33,3 +33,7 @@ class AgendamentoRequest extends FormRequest
         ];
     }
 }
+
+
+// O request valida os dados antes de chegar ao controller
+// retorna automaticamente erros de validação para a view, caso algum dado esteja errado 

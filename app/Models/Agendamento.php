@@ -10,7 +10,7 @@ class Agendamento extends Model
     protected $table = 'agendamentos'; 
 
     // Campos que podem ser preenchidos via create()
-    protected $fillable = [
+    protected $fillable = [ // define quais campos podem ser preenchidos via create() ou update(). Medida de seguranda Mass Assignment
         'user_id',
         'telefone',
         'servico',
@@ -22,6 +22,8 @@ class Agendamento extends Model
     // Relação com User
     public function user()
     {
-        return $this->belongsTo(User::class);
+        return $this->belongsTo(User::class); // cria uma relação Agendamento pertence a um User, ou seja, cada agendamento pertence a 1 usuário
     }
 }
+
+//A model representa uma tabela do banco de dados
