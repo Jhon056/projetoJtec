@@ -47,7 +47,8 @@
                     <strong>Montagem de PCs</strong>
                     <span class="valor">A partir de R$250</span>
                     <a href="#" class="saibaMais">Saiba mais</a>
-                    <p class="informacoes">Montamos seu computador personalizado conforme suas necessidades. O valor pode mudar de acordo com o modelo do gabinete</p>
+                    <p class="informacoes">Montamos seu computador personalizado conforme suas necessidades. O valor
+                        pode mudar de acordo com o modelo do gabinete</p>
                 </li>
                 <li>
                     <strong>Manutenção</strong>

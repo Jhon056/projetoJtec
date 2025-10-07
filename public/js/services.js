@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.toggle-link').forEach(link => {
+    document.querySelectorAll('.saibaMais').forEach(link => {
         link.addEventListener('click', (e) => {
-            e.preventDefault();
+            e.preventDefault(); // impede que apareça # na url
             const info = link.nextElementSibling;
             if (info.style.display === 'block') {
                 info.style.display = 'none';

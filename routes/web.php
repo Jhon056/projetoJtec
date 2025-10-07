@@ -16,7 +16,12 @@ Route::post('/atualizaSenha/{id}', [UserController::class, 'atualizaSenha'])->na
 
 
 Route::post('/store', [UserController::class, 'store'])->name('user.store');
-Route::get('/agendamento', [AgendamentoController::class, 'createAgendamento'])->name('agendamento.create');
-Route::post('/agendamento', [AgendamentoController::class, 'agendamentoStore'])->name('agendamento.store');
+
 Route::get('/login', [UserController::class, 'login'])->name('user.login');
 Route::post('/loginStore', [UserController:: class, 'loginStore'])->name('login.store');
+
+
+Route::middleware(['auth'])->group(function () {
+    Route::get('/agendamento', [AgendamentoController::class, 'createAgendamento'])->name('agendamento.create');
+    Route::post('/agendamento', [AgendamentoController::class, 'agendamentoStore'])->name('agendamento.store');
+});
